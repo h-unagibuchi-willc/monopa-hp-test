@@ -33,5 +33,6 @@ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fs=[...document.querySelectorAll('.f input,.f textarea')];let k=0,v=0;new Forge(document.getElementById('c'),{scene:'spring',frame(u,t,f){const sm=innerWidth<768;const g=1-fs.filter(e=>e.value).length/3;k=f.spring(g);Object.assign(u,{a:still?.6:Math.max(-.2,k),yaw:t*.2+f.mx*.3,pitch:.3,z:sm?13:7.4,x:sm?.1:.82,y:sm?.8:.2});}});
 </script>
 <script src="../motion.js?v=14"></script>
+<script defer src="../../js/clean-url.js?v=1"></script>
 </body>
 </html>

@@ -45,5 +45,6 @@ const f=()=>{if(!on)return;x.clearRect(0,0,c.width,c.height);if(P.length<90)P.pu
 P.forEach((p,i)=>{p.a+=(Math.random()-.5)*.3;p.x+=Math.cos(p.a)*.9+.25;p.y-=p.v;p.l-=.006;if(p.l<=0)P.splice(i,1);x.fillStyle=`rgba(255,${120+p.l*110|0},${40+p.l*60|0},${p.l})`;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});requestAnimationFrame(f)};f();}
 </script>
 <script src="../motion.js?v=14"></script>
+<script defer src="../../js/clean-url.js?v=1"></script>
 </body>
 </html>
